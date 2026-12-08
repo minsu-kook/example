@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="경남장애인생산품판매시설의 2027년 공공구매 예상품목 수요와 생산 규모·수량 및 아이디어를 조사합니다."
+    />
+    <title>경남장애인생산품판매시설 2027 수요조사</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="topline">
+      <div class="shell topline-inner">
+        <span>경남장애인생산품판매시설</span>
+        <span class="demo-label"><span></span> 수요조사 시연 · 실제 주문은 진행되지 않습니다</span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="./index.html" aria-label="경남장애인생산품판매시설 수요조사 홈">
+          <span class="brand-mark" aria-hidden="true">경</span>
+          <span class="brand-copy"><strong>경남장애인생산품판매시설</strong><small>2027 수요조사</small></span>
+        </a>
+        <nav class="main-nav" aria-label="주요 메뉴">
+          <a class="nav-link active" href="#catalog">품목 수요조사</a>
+          <a class="nav-link" href="#services" data-mode-link="services">용역 수요조사</a>
+          <a class="nav-link" href="#about">조사 안내</a>
+        </nav>
+        <a class="orders-link" href="./orders.html" aria-label="조사 내역 보기"><span aria-hidden="true">▤</span> 조사 내역</a>
+        <button class="cart-button" id="openCart" type="button" aria-label="조사 품목 목록 열기">
+          <span class="cart-icon" aria-hidden="true">🛒</span>
+          <span class="cart-button-label">조사 목록</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="shell hero-inner">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> 2027 GYEONGNAM PUBLIC PROCUREMENT SURVEY</div>
+            <h1>경남장애인생산품판매시설<br /><span>2027 공공구매 수요조사</span></h1>
+            <p>실제 주문은 진행되지 않습니다. 2027년 한 해 동안의 구매예상품목 수요와 장애인생산품 생산시설의 생산 규모·수량, 기타 아이디어를 조사합니다.</p>
+            <form class="hero-search" id="searchForm" role="search">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <label class="sr-only" for="searchInput">물품 또는 서비스 검색</label>
+              <input id="searchInput" type="search" placeholder="조사할 물품이나 용역을 검색하세요" />
+              <button type="submit">품목 검색</button>
+            </form>
+            <div class="popular-searches">
+              <span>예시 품목</span>
+              <button type="button" data-search="복사용지">복사용지</button>
+              <button type="button" data-search="청소">청소</button>
+              <button type="button" data-search="종량제봉투">종량제봉투</button>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="art-orbit orbit-one"></div>
+            <div class="art-orbit orbit-two"></div>
+            <div class="art-spark spark-one">✦</div>
+            <div class="art-spark spark-two">✳</div>
+            <div class="art-card card-paper"><span>📄</span><b>복사용지</b><small>기관 필수품</small></div>
+            <div class="art-card card-service"><span>🧹</span><b>시설 관리</b><small>전문 서비스</small></div>
+            <div class="art-basket"><span>🛍️</span></div>
+            <div class="art-stamp">PUBLIC<br />ON</div>
+          </div>
+          <div class="hero-note"><span class="note-check">✓</span> 품목과 예상 수량을 선택해 수요를 알려주세요</div>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="서비스 특징">
+        <div class="shell trust-inner">
+          <div class="trust-item"><span class="trust-icon mint">▦</span><span><b>2027 구매 수요</b><small>연간 예상 품목과 수량</small></span></div>
+          <span class="trust-divider"></span>
+          <div class="trust-item"><span class="trust-icon peach">⌕</span><span><b>수요 품목 선택</b><small>물품·용역을 간편하게 탐색</small></span></div>
+          <span class="trust-divider"></span>
+          <div class="trust-item"><span class="trust-icon lilac">♧</span><span><b>생산시설 연계</b><small>장애인생산품 생산 현황 조사</small></span></div>
+          <span class="trust-divider"></span>
+          <div class="trust-item"><span class="trust-icon yellow">♡</span><span><b>의견·아이디어 수렴</b><small>구매와 생산 관련 제안</small></span></div>
+        </div>
+      </section>
+
+      <section class="catalog-section shell" id="catalog">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">DISCOVER</span>
+            <h2>2027년 구매예상품목을 선택하세요</h2>
+            <p>예상 수량과 의견을 제출해 공공구매 수요조사에 참여할 수 있습니다.</p>
+          </div>
+          <a href="#catalog" class="text-link" id="viewAll">전체 품목 보기 <span>→</span></a>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="mode-tabs" role="tablist" aria-label="조사 품목 유형 선택">
+            <button type="button" class="mode-tab selected" id="productsTab" role="tab" aria-selected="true">물품</button>
+            <button type="button" class="mode-tab" id="servicesTab" role="tab" aria-selected="false">용역·서비스</button>
+          </div>
+          <div class="category-list" id="categoryList" aria-label="카테고리"></div>
+        </div>
+
+        <div class="results-bar">
+          <span id="resultsLabel">추천 물품 <b>0</b></span>
+          <label class="sort-select">정렬
+            <select id="sortSelect" aria-label="상품 정렬">
+              <option value="recommended">추천순</option>
+              <option value="name">이름순</option>
+              <option value="price-low">낮은 가격순</option>
+              <option value="price-high">높은 가격순</option>
+            </select>
+          </label>
+        </div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <span>⌕</span>
+          <strong>검색 결과가 없습니다</strong>
+          <p>다른 검색어를 입력하거나 카테고리를 바꿔보세요.</p>
+          <button type="button" id="resetFilters">전체 상품 보기</button>
+        </div>
+        <div class="catalog-footnote">품목과 가격은 화면 시연을 위한 예시입니다. 실제 주문·구매가 이루어지지 않습니다.</div>
+      </section>
+
+      <section class="service-banner" id="services">
+        <div class="shell service-banner-inner">
+          <div class="service-banner-icon" aria-hidden="true">✦</div>
+          <div>
+            <span class="section-kicker">FACILITY CARE</span>
+            <h2>시설관리 용역 수요도 함께 조사합니다</h2>
+            <p>에어컨·건물·저수조 청소와 문서 파쇄 등 필요한 서비스 수요를 선택해 주세요.</p>
+          </div>
+          <button class="outline-button" type="button" id="browseServices">용역 품목 보기 <span>→</span></button>
+        </div>
+      </section>
+
+      <section class="facility-survey-section shell">
+        <div class="facility-survey-card">
+          <div class="facility-survey-mark" aria-hidden="true">▦</div>
+          <div class="facility-survey-copy">
+            <span class="section-kicker">FOR PRODUCTION FACILITIES</span>
+            <h2>장애인생산품 생산시설 현황도 들려주세요</h2>
+            <p>생산 품목과 2027년 연간 생산 가능 규모, 공공구매에 바라는 아이디어를 함께 조사합니다.</p>
+          </div>
+          <button class="outline-button" type="button" id="openFacilitySurvey">생산현황 입력 <span>→</span></button>
+        </div>
+      </section>
+
+      <section class="how-section shell" id="about">
+        <div class="section-heading centered">
+          <div><span class="section-kicker">ABOUT THE SURVEY</span><h2>2027 경남장애인생산품판매시설 수요조사</h2><p>기관의 예상 수요와 생산시설의 현황·의견을 모으기 위한 시연 화면입니다.</p></div>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>예상품목 찾기</h3><p>카테고리와 검색으로<br />필요한 품목을 선택하세요.</p></div>
+          <div class="step-arrow" aria-hidden="true">→</div>
+          <div class="step"><span class="step-number">02</span><div class="step-icon">▤</div><h3>예상 수량 입력</h3><p>2027년 구매가 예상되는<br />품목 수량을 선택하세요.</p></div>
+          <div class="step-arrow" aria-hidden="true">→</div>
+          <div class="step"><span class="step-number">03</span><div class="step-icon">✓</div><h3>수요조사 제출</h3><p>기관 정보와 의견을 입력하면<br />시연 내역을 확인할 수 있습니다.</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <a class="brand footer-brand" href="./index.html" aria-label="경남장애인생산품판매시설 수요조사 홈"><span class="brand-mark">경</span><span class="brand-copy"><strong>경남장애인생산품판매시설</strong><small>2027 수요조사</small></span></a>
+        <div class="footer-copy"><p>2027년 경남장애인생산품판매시설 수요조사 시연 화면입니다.</p><small>실제 주문·결제는 없으며 응답은 이 브라우저에만 저장됩니다.</small></div>
+        <span class="footer-copyright">© 2026 GYEONGNAM DEMO</span>
+      </div>
+    </footer>
+
+    <dialog class="modal" id="cartDialog" aria-labelledby="cartTitle">
+      <div class="modal-header"><div><span class="section-kicker">SURVEY ITEMS</span>      <h2 id="cartTitle">수요조사 품목</h2></div><button class="icon-button" type="button" data-close="cartDialog" aria-label="닫기">×</button></div>
+      <div class="cart-content" id="cartContent"></div>
+      <div class="cart-summary" id="cartSummary"></div>
+      <form class="checkout-form" id="checkoutForm">
+        <div class="form-divider"><span>수요조사 응답</span></div>
+        <div class="form-grid">
+          <label class="full-field">응답기관 구분
+            <select name="organizationType" required>
+              <option value="">기관 구분을 선택하세요</option>
+              <option value="provincial_hq">경상남도청 본청 (1개소)</option>
+              <option value="municipality">경상남도 18개 시·군</option>
+              <option value="municipal_enterprise">시·군 공기업</option>
+              <option value="public_corporation">공사·공단</option>
+            </select>
+          </label>
+          <label class="full-field" data-municipality-field hidden>시·군
+            <select name="municipality"><option value="">시·군을 선택하세요</option></select>
+          </label>
+          <label class="full-field" data-organization-name-field hidden>공기업·공사·공단명
+            <input name="organization" placeholder="기관 또는 기업명을 입력하세요" />
+          </label>
+          <label class="full-field">담당 부서 <input name="department" placeholder="예: 회계과 (선택)" /></label>
+          <label class="full-field">기타 의견·아이디어 <textarea name="ideas" rows="3" placeholder="구매 수요, 장애인생산품 생산시설 관련 의견이나 아이디어를 적어주세요. 개인 연락처 등 개인정보는 입력하지 마세요."></textarea></label>
+        </div>
+        <button class="primary-button submit-order" type="submit">수요조사 제출하기 <span>→</span></button>
+        <p class="form-disclaimer">실제 주문은 아닙니다. 시연 응답은 이 브라우저에만 저장되고 서버로 전송되지 않습니다.</p>
+      </form>
+    </dialog>
+
+    <dialog class="modal service-modal" id="serviceDialog" aria-labelledby="serviceDialogTitle">
+      <div class="modal-header"><div><span class="section-kicker">SERVICE DEMAND</span><h2 id="serviceDialogTitle">용역 수요 의견</h2></div><button class="icon-button" type="button" data-close="serviceDialog" aria-label="닫기">×</button></div>
+      <p class="modal-intro" id="serviceDialogIntro">필요한 용역의 예상 수요를 선택해 주세요. 시연 응답은 현재 브라우저에만 저장됩니다.</p>
+      <form id="serviceForm" class="service-form">
+        <input type="hidden" name="serviceName" />
+        <label>요청 서비스 <input name="serviceDisplay" readonly /></label>
+        <div class="form-grid">
+          <label class="full-field">응답기관 구분
+            <select name="organizationType" required>
+              <option value="">기관 구분을 선택하세요</option>
+              <option value="provincial_hq">경상남도청 본청 (1개소)</option>
+              <option value="municipality">경상남도 18개 시·군</option>
+              <option value="municipal_enterprise">시·군 공기업</option>
+              <option value="public_corporation">공사·공단</option>
+            </select>
+          </label>
+          <label class="full-field" data-municipality-field hidden>시·군
+            <select name="municipality"><option value="">시·군을 선택하세요</option></select>
+          </label>
+          <label class="full-field" data-organization-name-field hidden>공기업·공사·공단명
+            <input name="organization" placeholder="기관 또는 기업명을 입력하세요" />
+          </label>
+          <label>연간 예상 횟수 <input name="frequency" type="number" min="1" placeholder="예: 4회" /></label>
+          <label class="full-field">기타 의견 <textarea name="details" rows="3" placeholder="필요한 작업 범위나 조사 의견을 적어주세요."></textarea></label>
+        </div>
+        <button class="primary-button submit-order" type="submit">용역 수요 제출 <span>→</span></button>
+        <p class="form-disclaimer">실제 용역 요청이 아닙니다. 시연 응답은 이 브라우저에만 저장됩니다.</p>
+      </form>
+    </dialog>
+
+    <dialog class="modal facility-modal" id="facilityDialog" aria-labelledby="facilityDialogTitle">
+      <div class="modal-header"><div><span class="section-kicker">FACILITY CAPACITY SURVEY</span><h2 id="facilityDialogTitle">생산시설 현황 조사</h2></div><button class="icon-button" type="button" data-close="facilityDialog" aria-label="닫기">×</button></div>
+      <p class="modal-intro">생산시설의 품목별 생산 규모를 조사합니다. 시연 응답은 현재 브라우저에만 저장됩니다.</p>
+      <form id="facilityForm" class="service-form">
+        <div class="form-grid">
+          <label class="full-field">생산시설명 <input name="facilityName" required placeholder="시설명을 입력하세요" /></label>
+          <label class="full-field">주요 생산 품목 <textarea name="products" rows="2" required placeholder="예: 복사용지, 화장지 (품목별로 입력)"></textarea></label>
+          <label class="full-field">2027년 연간 생산 가능 규모·수량 <textarea name="capacity" rows="2" required placeholder="예: 복사용지 연 12,000박스, 화장지 연 6,000박스"></textarea></label>
+          <label class="full-field">기타 아이디어 <textarea name="ideas" rows="3" placeholder="공공구매와 관련한 제안이나 전달하고 싶은 내용을 적어주세요. 개인 연락처 등 개인정보는 입력하지 마세요."></textarea></label>
+        </div>
+        <button class="primary-button submit-order" type="submit">생산현황 시연 제출 <span>→</span></button>
+        <p class="form-disclaimer">실제 제출이나 기관 전달은 되지 않습니다. 시연 응답은 서버로 전송되지 않습니다.</p>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

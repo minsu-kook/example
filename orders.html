@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="경남장애인생산품판매시설 2027 수요조사 시연 응답 내역을 확인하세요." />
+    <title>수요조사 내역 | 경남장애인생산품판매시설</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./orders.js" defer></script>
+  </head>
+  <body>
+    <div class="topline">
+      <div class="shell topline-inner">
+        <span>경남장애인생산품판매시설</span>
+        <span class="demo-label"><span></span> 수요조사 시연 · 실제 주문은 진행되지 않습니다</span>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="./index.html" aria-label="경남장애인생산품판매시설 수요조사 홈">
+          <span class="brand-mark" aria-hidden="true">경</span>
+          <span class="brand-copy"><strong>경남장애인생산품판매시설</strong><small>2027 수요조사</small></span>
+        </a>
+        <nav class="main-nav" aria-label="주요 메뉴">
+          <a class="nav-link" href="./index.html#catalog">품목 수요조사</a>
+          <a class="nav-link" href="./index.html#services">용역 수요조사</a>
+          <a class="nav-link active" href="./orders.html" aria-current="page">조사 내역</a>
+        </nav>
+        <a class="orders-link" href="./index.html#catalog" aria-label="품목 조사하기"><span aria-hidden="true">＋</span> 품목 조사하기</a>
+      </div>
+    </header>
+
+    <main class="orders-main shell">
+      <div class="orders-heading">
+        <div>
+          <span class="section-kicker">SURVEY HISTORY</span>
+          <h1>수요조사 시연 내역</h1>
+          <p>이 브라우저에서 제출한 구매·용역 수요와 생산시설 의견을 확인할 수 있습니다.</p>
+        </div>
+        <a class="outline-button" href="./index.html#catalog">품목 조사하기 <span>→</span></a>
+      </div>
+
+      <div class="orders-summary">
+        <span>응답 <strong id="orderCount">0</strong>건</span>
+        <label class="response-filter">구분별 보기
+          <select id="responseFilter" aria-label="응답 기관 구분별 보기">
+            <option value="all">전체 응답</option>
+            <option value="provincial_hq">경상남도청 본청</option>
+            <option value="municipality">18개 시·군 전체</option>
+            <optgroup label="시·군별 보기">
+              <option value="municipality:창원시">창원시</option>
+              <option value="municipality:진주시">진주시</option>
+              <option value="municipality:통영시">통영시</option>
+              <option value="municipality:사천시">사천시</option>
+              <option value="municipality:김해시">김해시</option>
+              <option value="municipality:밀양시">밀양시</option>
+              <option value="municipality:거제시">거제시</option>
+              <option value="municipality:양산시">양산시</option>
+              <option value="municipality:의령군">의령군</option>
+              <option value="municipality:함안군">함안군</option>
+              <option value="municipality:창녕군">창녕군</option>
+              <option value="municipality:고성군">고성군</option>
+              <option value="municipality:남해군">남해군</option>
+              <option value="municipality:하동군">하동군</option>
+              <option value="municipality:산청군">산청군</option>
+              <option value="municipality:함양군">함양군</option>
+              <option value="municipality:거창군">거창군</option>
+              <option value="municipality:합천군">합천군</option>
+            </optgroup>
+            <option value="municipal_enterprise">시·군 공기업</option>
+            <option value="public_corporation">공사·공단</option>
+            <option value="service">용역 수요</option>
+            <option value="facility">생산시설</option>
+          </select>
+        </label>
+        <span class="local-storage-note">응답은 현재 브라우저에만 저장되며 서버로 전송되지 않습니다.</span>
+      </div>
+      <div class="orders-list" id="ordersList" aria-live="polite"></div>
+      <section class="orders-empty" id="ordersEmpty" hidden>
+        <span class="empty-order-icon" aria-hidden="true">▤</span>
+        <h2 id="ordersEmptyTitle">아직 수요조사 응답이 없습니다</h2>
+        <p id="ordersEmptyDescription">예상품목과 수량을 선택하고 시연 응답을 제출하면 여기에 표시됩니다.</p>
+        <a class="primary-button empty-order-link" href="./index.html#catalog">품목 조사하기 <span>→</span></a>
+      </section>
+      <section class="orders-error" id="ordersError" role="alert" hidden>
+        <strong>수요조사 내역을 불러오지 못했습니다.</strong>
+        <p>브라우저 저장 공간을 확인한 뒤 페이지를 새로고침해 주세요.</p>
+      </section>
+      <p class="orders-disclaimer">시연용 내역입니다. 실제 주문은 아니며 응답은 다른 기기와 공유되지 않습니다.</p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <a class="brand footer-brand" href="./index.html" aria-label="경남장애인생산품판매시설 수요조사 홈"><span class="brand-mark">경</span><span class="brand-copy"><strong>경남장애인생산품판매시설</strong><small>2027 수요조사</small></span></a>
+        <div class="footer-copy"><p>2027년 경남장애인생산품판매시설 수요조사 시연 화면입니다.</p><small>실제 주문·결제는 발생하지 않습니다.</small></div>
+        <span class="footer-copyright">© 2026 GYEONGNAM DEMO</span>
+      </div>
+    </footer>
+  </body>
+</html>
